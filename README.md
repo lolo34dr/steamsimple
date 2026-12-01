@@ -4,8 +4,6 @@
 
 [Releases](https://github.com/lolo34dr/steamsimple/releases)
 
-<sub>Snapshot: 2026-12-01 · Source lines counted with cloc, excluding common dependency and build directories. Downloads count GitHub release assets.</sub>
-
 Steam Simple est un launcher personnalisé pour vos jeux Steam, offrant une interface intuitive et des options avancées pour gérer vos paramètres de lancement.
 
 ## 🎮 Fonctionnalités
