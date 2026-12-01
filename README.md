@@ -1,7 +1,5 @@
 # Steam Simple
 
-![Lines of Code: 427 · Lines of Comments: 60 · Repo Size: 27 KiB · Release Downloads: 3 · License: GPL-3.0 · Latest Release: SteamSimple](repo-metrics.svg)
-
 [Releases](https://github.com/lolo34dr/steamsimple/releases)
 
 Steam Simple est un launcher personnalisé pour vos jeux Steam, offrant une interface intuitive et des options avancées pour gérer vos paramètres de lancement.
